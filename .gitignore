@@ -1,0 +1,22 @@
+# Data and Logs
+dataset/
+runs/
+final_validation*
+*.log
+
+# Model Weights (Large Files)
+*.pt
+yolo11_backbone/
+yolo11_bifpn_backbone/
+yolov8_custom3/
+yolov8n_bifpn_stage3/
+
+# Python Environment
+__pycache__/
+*.pyc
+venv/
+.env
+
+# OS Files
+.DS_Store
+Thumbs.db

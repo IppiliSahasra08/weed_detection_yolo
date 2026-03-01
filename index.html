@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weed Detection Analysis</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Weed Detection <span>AI Comparison</span></h1>
+            <p>Compare baseline YOLOv8 with BiFPN-enhanced architecture</p>
+        </header>
+
+        <section class="upload-section">
+            <div class="upload-card">
+                <input type="file" id="imageInput" accept="image/*" hidden>
+                <label for="imageInput" class="upload-label">
+                    <div class="upload-icon">📸</div>
+                    <span>Click to Upload Image</span>
+                </label>
+            </div>
+        </section>
+
+        <main id="results" class="results-container hidden">
+            <div class="result-card" id="model1-card">
+                <div class="card-header">
+                    <h2>Model 1: Baseline</h2>
+                    <span class="badge">V8 Custom</span>
+                </div>
+                <div class="image-wrapper">
+                    <img id="model1-img" src="" alt="Model 1 Prediction">
+                </div>
+                <div class="metrics">
+                    <div class="metric-item">
+                        <span class="label">Time:</span>
+                        <span id="model1-time" class="value">-</span>
+                    </div>
+                    <div class="metric-item">
+                        <span class="label">Count:</span>
+                        <span id="model1-count" class="value">-</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="result-card" id="model2-card">
+                <div class="card-header">
+                    <h2>Model 2: BiFPN</h2>
+                    <span class="badge highlight">V8 BiFPN</span>
+                </div>
+                <div class="image-wrapper">
+                    <img id="model2-img" src="" alt="Model 2 Prediction">
+                </div>
+                <div class="metrics">
+                    <div class="metric-item">
+                        <span class="label">Time:</span>
+                        <span id="model2-time" class="value">-</span>
+                    </div>
+                    <div class="metric-item">
+                        <span class="label">Count:</span>
+                        <span id="model2-count" class="value">-</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="result-card" id="model3-card">
+                <div class="card-header">
+                    <h2>Model 3: Y11 Base</h2>
+                    <span class="badge">V11 Backbone</span>
+                </div>
+                <div class="image-wrapper">
+                    <img id="model3-img" src="" alt="Model 3 Prediction">
+                </div>
+                <div class="metrics">
+                    <div class="metric-item">
+                        <span class="label">Time:</span>
+                        <span id="model3-time" class="value">-</span>
+                    </div>
+                    <div class="metric-item">
+                        <span class="label">Count:</span>
+                        <span id="model3-count" class="value">-</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="result-card" id="model4-card">
+                <div class="card-header">
+                    <h2>Model 4: Y11 BiFPN</h2>
+                    <span class="badge highlight">V11 BiFPN</span>
+                </div>
+                <div class="image-wrapper">
+                    <img id="model4-img" src="" alt="Model 4 Prediction">
+                </div>
+                <div class="metrics">
+                    <div class="metric-item">
+                        <span class="label">Time:</span>
+                        <span id="model4-time" class="value">-</span>
+                    </div>
+                    <div class="metric-item">
+                        <span class="label">Count:</span>
+                        <span id="model4-count" class="value">-</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <div id="loader" class="loader hidden">
+            <div class="spinner"></div>
+            <p>Analyzing Image...</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

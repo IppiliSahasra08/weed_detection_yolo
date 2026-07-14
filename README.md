@@ -8,7 +8,13 @@
 
 This repository accompanies our research paper *"Comparative Analysis of Enhanced YOLO Architectures with DSG Backbone for Multi-Class Weed Detection"* (currently under review). It contains an interactive web application for comparing four YOLO model variants side-by-side on real weed detection imagery, along with the full experimental results.
 
-📊 **[View the full results presentation](#-full-presentation)**
+---
+
+## 📄 Full Presentation
+
+The complete slide deck — including the study objectives, architecture diagrams, per-class error analysis, and discussion of why BiFPN underperformed — is available here:
+
+**[📥 View/Download the full results presentation (PDF)](docs/presentation.pdf)**
 
 ---
 
@@ -113,15 +119,6 @@ python app.py
 # 4. Open index.html in your browser
 ```
 
----
-
-## 📄 Full Presentation
-
-The complete slide deck — including the study objectives, architecture diagrams, per-class error analysis, and discussion of why BiFPN underperformed — is available here:
-
-**[📥 View/Download the full results presentation (PDF)](docs/presentation.pdf)**
-
-> See [Linking the presentation](#linking-the-presentation) below for how this file gets into the repo.
 
 ---
 
